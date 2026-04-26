@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <title>Kafić App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="login-section">
+            <h2>Prijava</h2>
+            <input type="email" id="email" placeholder="Email">
+            <input type="password" id="pass" placeholder="Lozinka">
+            <button onclick="prijava()">Prijavi se</button>
+        </div>
+
+        <div id="app-section" style="display:none;">
+    <h3>1. Odaberi sto:</h3>
+    <select id="odabrani-sto" class="input-polje">
+        </select>
+
+    <h3>2. Današnji Meni:</h3>
+    <div id="lista"></div>
+    <hr>
+
+    <h4>Dodaj novi artikal u meni:</h4>
+    <input type="text" id="novi-naziv" placeholder="Naziv artikla (npr. Kafa)">
+    <input type="number" id="nova-cijena" placeholder="Cijena (KM)">
+    <button onclick="dodajArtikal()" class="btn-dodaj">Dodaj u Meni</button>
+</div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
